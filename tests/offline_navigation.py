@@ -145,6 +145,17 @@ class OfflineNavigationTests(unittest.TestCase):
         self.assertFalse(self.window.ui_upgradableapps_box.get_visible())
         self.assertFalse(self.window.ui_upgradableapps_flowbox.get_visible())
 
+    def test_content_area_expands_without_the_category_panel(self):
+        # The category panel used to be the only vertically expanding child;
+        # hiding it left the installed list at its natural height.
+        content_row = self.window.ui_right_stack.get_parent()
+        for connection in (False, True):
+            with self.subTest(connection=connection):
+                self.window.Server.connection = connection
+                self.show_home()
+                self.assertEqual(self.window.ui_leftcats_box.get_visible(), connection)
+                self.assertTrue(content_row.compute_expand(Gtk.Orientation.VERTICAL))
+
     def test_online_result_restores_home_after_failure(self):
         self.show_home()
         self.window.Server.connection = True
