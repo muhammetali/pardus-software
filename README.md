@@ -1,5 +1,18 @@
 # PR #63 doğrulama kayıtları
 
+**13 Aralık:** GTK testleri PR'dan çıkarılıp bu dala taşındı (`tests/`). PR artık
+yalnız kaynak değişikliğini içerir; başı `02e87c5`. Çalıştırmak için `tests/`
+dizinini PR dalının köküne kopyalayın:
+
+```sh
+xvfb-run -a python3 tests/offline_navigation.py
+```
+
+`02e87c5` üzerinde 11 test geçti (`2026-12-13/yerlesim/testler-02e87c5.log`).
+Testli önceki PR başı `b87519f`, fork'ta `archive/offline-installed-apps-with-tests`
+dalında duruyor; `src/` ve `ui/` iki başta birebir aynı.
+[HTML yanıtı ve liste yüksekliği ölçümleri](2026-12-13/README.md).
+
 **16 Ekim ek doğrulaması:** [Pardus 23, GNOME ve gerçek kaldırma kayıtları](2026-10-16/README.md).
 Aşağıdaki kayıt 15 Ekim koşullarını anlatır; güncel kapsam ve gözlemler ek kayıttadır.
 
@@ -7,8 +20,8 @@ Aşağıdaki kayıt 15 Ekim koşullarını anlatır; güncel kapsam ve gözlemle
 Depo paketi: `pardus-software 1.0.6`. Taban: `d99c804`.
 Test edilen PR: `84844cbf566cf339c9784cf61850e62bd0303c34`.
 
-Bu dal yalnız ölçüm kayıtlarını içerir. Uygulama değişikliği ve çalıştırılabilir
-GTK testleri [PR #63](https://github.com/pardus/pardus-software/pull/63) içindedir.
+O tarihte GTK testleri [PR #63](https://github.com/pardus/pardus-software/pull/63)
+içindeydi; 13 Aralık'tan beri bu daldadır (yukarıdaki not).
 
 ## Yeniden çalıştırma
 
