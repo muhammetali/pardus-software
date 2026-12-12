@@ -1,0 +1,264 @@
+GÖZCÜ başladı (kalp 5s, hata=kayıt)
+AŞAMA pencere-acilisi (sınır 45s) t=0
+[2026-12-13 01:08:04] [MainWindow] [INFO] Logger setup completed.
+[2026-12-13 01:08:04] [MainWindow] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [MainWindow] [INFO] user_locale: tr
+[2026-12-13 01:08:05] [MainWindow] [INFO] monitor from get_primary_monitor
+[2026-12-13 01:08:05] [MainWindow] [INFO] window w:1028 h:661 | monitor w:1280 h:800 s:1
+[2026-12-13 01:08:05] [MainWindow] [INFO] decoration_layout: icon,menu:minimize,maximize,close
+[2026-12-13 01:08:05] [MainWindow] [INFO] new_decoration_layout: menu:minimize,maximize,close
+[2026-12-13 01:08:05] [MainWindow] [INFO] theme_name: pardus-xfce
+[2026-12-13 01:08:05] [AppImage] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [AppImage] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [AppDetail] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [AppDetail] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [AppRequest] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [AppRequest] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [GnomeComment] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [GnomeComment] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [PardusComment] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [PardusComment] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [Utils] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [Utils] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [UserSettings] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [UserSettings] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:05] [UserSettings] [INFO] in readconfig
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_animations: True
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_only_available: True
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_gnome_comments: True
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_dark_theme: False
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_auto_apt_update: True
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_last_apt_update: 0
+[2026-12-13 01:08:05] [MainWindow] [INFO] config_force_apt_update_time: 0
+[2026-12-13 01:08:05] [MainWindow] [INFO] Pardus GNU/Linux, 25.2, yirmibes, ( , Tty)
+[2026-12-13 01:08:05] [MainWindow] [INFO] start done
+AŞAMA sunucu-yaniti-bekleniyor (sınır 55s) t=2[2026-12-13 01:08:05] [Package] [INFO] Logger setup completed.
+[2026-12-13 01:08:05] [Package] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+
+KALP t=5 aşama=sunucu-yaniti-bekleniyor bekleme=3/55
+[2026-12-13 01:08:10] [MainWindow] [INFO] package completed
+[2026-12-13 01:08:10] [Server] [INFO] Logger setup completed.
+[2026-12-13 01:08:10] [Server] [INFO] /home/pardus/sw-lab/m63fix/src/Main.py is starting.
+[2026-12-13 01:08:10] [MainWindow] [INFO] server url getted from new type config
+[2026-12-13 01:08:10] [MainWindow] [INFO] server url: https://apps.pardus.org.tr
+[2026-12-13 01:08:10] [MainWindow] [INFO] repo permission: 1
+[2026-12-13 01:08:10] [MainWindow] [INFO] myapps permission: 1
+[2026-12-13 01:08:10] [MainWindow] [INFO] Controlling server hashes
+[2026-12-13 01:08:10] [MainWindow] [INFO] server func done
+[2026-12-13 01:08:10] [MainWindow] [INFO] ServerHashesCB : True
+[2026-12-13 01:08:10] [MainWindow] [INFO] download_apps: True
+[2026-12-13 01:08:10] [MainWindow] [INFO] download_icons: False
+[2026-12-13 01:08:10] [MainWindow] [INFO] download_images: False
+[2026-12-13 01:08:10] [MainWindow] [INFO] download_cats: False
+[2026-12-13 01:08:10] [MainWindow] [INFO] download_home: True
+[2026-12-13 01:08:10] [MainWindow] [INFO] Getting application metadata from server
+[2026-12-13 01:08:10] [MainWindow] [INFO] Getting applications from server
+[2026-12-13 01:08:10] [MainWindow] [INFO] Getting homepage from server
+[2026-12-13 01:08:11] [MainWindow] [INFO] ServerFilesCB apps : True
+[2026-12-13 01:08:12] [MainWindow] [INFO] ServerFilesCB home : True
+[2026-12-13 01:08:12] [MainWindow] [INFO] Preparing the application interface
+[2026-12-13 01:08:13] [MainWindow] [INFO] in set_initial_home
+[2026-12-13 01:08:13] [MainWindow] [INFO] set_initial_home done.
+[2026-12-13 01:08:13] [MainWindow] [INFO] in set_applications
+KALP t=10 aşama=sunucu-yaniti-bekleniyor bekleme=8/55
+[2026-12-13 01:08:14] [MainWindow] [INFO] set_applications done
+[2026-12-13 01:08:14] [MainWindow] [INFO] Upgradable apps: 
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_upgradables
+[2026-12-13 01:08:14] [MainWindow] [INFO] set_upgradables done
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_most_apps
+[2026-12-13 01:08:14] [Package] [INFO] user version: 1.0.7 > server version: 1.0.5
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_trend_apps
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_editor_apps
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_mostdown_apps
+[2026-12-13 01:08:14] [MainWindow] [INFO] in set_recent_apps
+[2026-12-13 01:08:14] [MainWindow] [INFO] Error creating textual authentication agent: Error opening current controlling terminal for the process (`/dev/tty'): No such device or address
+
+[2026-12-13 01:08:18] [MainWindow] [INFO] on_myapps_worker_done
+KALP t=15 aşama=sunucu-yaniti-bekleniyor bekleme=13/55
+KALP t=20 aşama=sunucu-yaniti-bekleniyor bekleme=18/55
+KALP t=25 aşama=sunucu-yaniti-bekleniyor bekleme=23/55
+AŞAMA tiklama-sonrasi (sınır 30s) t=25
+KALP t=30 aşama=tiklama-sonrasi bekleme=5/30
+KALP t=35 aşama=tiklama-sonrasi bekleme=10/30
+KALP t=40 aşama=tiklama-sonrasi bekleme=15/30
+{
+ "src": "/home/pardus/sw-lab/m63fix/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 25.0,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "discover",
+   "connection": true,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 0,
+   "installed_list_height": 1,
+   "installed_scroll": {
+    "upper": 209,
+    "page": 0
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar",
+   "seconds": 29.5,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": true,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 661
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar-15sn",
+   "seconds": 40.6,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": true,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 661
+   },
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = https://apps.pardus.org.tr\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 11.1,
+ "chain": [
+  {
+   "ad": "ui_installedapps_scrolledwindow",
+   "tür": "ScrolledWindow",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "ui_installed_box",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_installedapps_scrolledwindow:görünür"
+   ]
+  },
+  {
+   "ad": "ui_right_stack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": true,
+   "vexpand_set": true,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "___object_21___",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_leftcats_box:görünür,vexpand",
+    "___object_25___:görünür",
+    "ui_right_stack:görünür,vexpand"
+   ]
+  },
+  {
+   "ad": "ui_pardus_home_box",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": [
+    "___object_21___:görünür"
+   ]
+  },
+  {
+   "ad": "homestack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": true,
+   "vexpand_set": true,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "homepaned",
+   "tür": "Paned",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "HomeBox",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": [
+    "homepaned:görünür",
+    "bottomrevealer:görünür"
+   ]
+  },
+  {
+   "ad": "mainstack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "MainWindow",
+   "tür": "Window",
+   "yükseklik": 760,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  }
+ ]
+}

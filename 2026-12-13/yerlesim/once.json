@@ -1,0 +1,181 @@
+{
+ "src": "/home/pardus/sw-lab/m63/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 20.1,
+   "mainstack": "home",
+   "homestack": "noserver",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": {
+    "mapped": true,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 0,
+   "installed_list_height": 1,
+   "installed_scroll": {
+    "upper": 209,
+    "page": 0
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar",
+   "seconds": 24.6,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": false,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 450
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar-15sn",
+   "seconds": 35.7,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": false,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 450
+   },
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:9\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 6.7,
+ "chain": [
+  {
+   "ad": "ui_installedapps_scrolledwindow",
+   "tür": "ScrolledWindow",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "ui_installed_box",
+   "tür": "Box",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_installedapps_scrolledwindow:görünür"
+   ]
+  },
+  {
+   "ad": "ui_right_stack",
+   "tür": "Stack",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "___object_21___",
+   "tür": "Box",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_leftcats_box:gizli,vexpand",
+    "___object_25___:görünür",
+    "ui_right_stack:görünür"
+   ]
+  },
+  {
+   "ad": "ui_pardus_home_box",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "___object_21___:görünür"
+   ]
+  },
+  {
+   "ad": "homestack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": true,
+   "vexpand_set": true,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "homepaned",
+   "tür": "Paned",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "HomeBox",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": [
+    "homepaned:görünür",
+    "bottomrevealer:görünür"
+   ]
+  },
+  {
+   "ad": "mainstack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "MainWindow",
+   "tür": "Window",
+   "yükseklik": 760,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  }
+ ]
+}

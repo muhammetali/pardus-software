@@ -1,0 +1,21 @@
+{
+ "src": "/usr/share/pardus/pardus-software/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 60.2,
+   "mainstack": "splash",
+   "homestack": "pardushome",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": null,
+   "installed_rows": 0,
+   "callback_errors": [
+    "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ]
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:8099\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": null
+}

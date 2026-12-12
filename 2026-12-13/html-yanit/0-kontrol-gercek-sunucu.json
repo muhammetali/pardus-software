@@ -1,0 +1,19 @@
+{
+ "src": "/usr/share/pardus/pardus-software/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 90.2,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "discover",
+   "connection": true,
+   "installed_button": null,
+   "installed_rows": 90,
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = https://apps.pardus.org.tr\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 12.2
+}

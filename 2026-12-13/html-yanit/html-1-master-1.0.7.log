@@ -1,0 +1,64 @@
+[2026-12-13 00:37:55] [MainWindow] [INFO] Logger setup completed.
+[2026-12-13 00:37:55] [MainWindow] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [MainWindow] [INFO] user_locale: tr
+[2026-12-13 00:37:56] [MainWindow] [INFO] monitor from get_primary_monitor
+[2026-12-13 00:37:56] [MainWindow] [INFO] window w:1028 h:661 | monitor w:1280 h:800 s:1
+[2026-12-13 00:37:56] [MainWindow] [INFO] decoration_layout: icon,menu:minimize,maximize,close
+[2026-12-13 00:37:56] [MainWindow] [INFO] new_decoration_layout: menu:minimize,maximize,close
+[2026-12-13 00:37:56] [MainWindow] [INFO] theme_name: pardus-xfce
+[2026-12-13 00:37:56] [AppImage] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [AppImage] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [AppDetail] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [AppDetail] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [AppRequest] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [AppRequest] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [GnomeComment] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [GnomeComment] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [PardusComment] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [PardusComment] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [Utils] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [Utils] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [UserSettings] [INFO] Logger setup completed.
+[2026-12-13 00:37:56] [UserSettings] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:37:56] [UserSettings] [INFO] in readconfig
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_animations: True
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_only_available: True
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_gnome_comments: True
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_dark_theme: False
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_auto_apt_update: True
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_last_apt_update: 0
+[2026-12-13 00:37:56] [MainWindow] [INFO] config_force_apt_update_time: 0
+[2026-12-13 00:37:56] [MainWindow] [INFO] Pardus GNU/Linux, 25.2, yirmibes, ( , Tty)
+[2026-12-13 00:37:57] [MainWindow] [INFO] start done
+[2026-12-13 00:37:57] [Package] [INFO] Logger setup completed.
+[2026-12-13 00:37:57] [Package] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:38:01] [MainWindow] [INFO] package completed
+[2026-12-13 00:38:01] [Server] [INFO] Logger setup completed.
+[2026-12-13 00:38:01] [Server] [INFO] /usr/share/pardus/pardus-software/src/Main.py is starting.
+[2026-12-13 00:38:01] [MainWindow] [INFO] server url getted from new type config
+[2026-12-13 00:38:01] [MainWindow] [INFO] server url: http://127.0.0.1:8099
+[2026-12-13 00:38:01] [MainWindow] [INFO] repo permission: 1
+[2026-12-13 00:38:01] [MainWindow] [INFO] myapps permission: 1
+[2026-12-13 00:38:01] [MainWindow] [INFO] Controlling server hashes
+[2026-12-13 00:38:01] [MainWindow] [INFO] server func done
+{
+ "src": "/usr/share/pardus/pardus-software/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 60.2,
+   "mainstack": "splash",
+   "homestack": "pardushome",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": null,
+   "installed_rows": 0,
+   "callback_errors": [
+    "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ]
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:8099\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": null
+}

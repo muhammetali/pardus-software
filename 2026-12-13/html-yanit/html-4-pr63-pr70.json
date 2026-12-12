@@ -1,0 +1,36 @@
+{
+ "src": "/home/pardus/sw-lab/m6370/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 60.1,
+   "mainstack": "home",
+   "homestack": "noserver",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": {
+    "mapped": true,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar",
+   "seconds": 64.5,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": false,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:8099\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 6.7
+}

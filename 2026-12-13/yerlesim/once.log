@@ -1,0 +1,248 @@
+GÖZCÜ başladı (kalp 5s, hata=kayıt)
+AŞAMA pencere-acilisi (sınır 45s) t=0
+[2026-12-13 01:06:50] [MainWindow] [INFO] Logger setup completed.
+[2026-12-13 01:06:50] [MainWindow] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [MainWindow] [INFO] user_locale: tr
+[2026-12-13 01:06:51] [MainWindow] [INFO] monitor from get_primary_monitor
+[2026-12-13 01:06:51] [MainWindow] [INFO] window w:1028 h:661 | monitor w:1280 h:800 s:1
+[2026-12-13 01:06:51] [MainWindow] [INFO] decoration_layout: icon,menu:minimize,maximize,close
+[2026-12-13 01:06:51] [MainWindow] [INFO] new_decoration_layout: menu:minimize,maximize,close
+[2026-12-13 01:06:51] [MainWindow] [INFO] theme_name: pardus-xfce
+[2026-12-13 01:06:51] [AppImage] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [AppImage] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [AppDetail] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [AppDetail] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [AppRequest] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [AppRequest] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [GnomeComment] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [GnomeComment] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [PardusComment] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [PardusComment] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [Utils] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [Utils] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [UserSettings] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [UserSettings] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:51] [UserSettings] [INFO] in readconfig
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_animations: True
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_only_available: True
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_gnome_comments: True
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_dark_theme: False
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_auto_apt_update: True
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_last_apt_update: 0
+[2026-12-13 01:06:51] [MainWindow] [INFO] config_force_apt_update_time: 0
+[2026-12-13 01:06:51] [MainWindow] [INFO] Pardus GNU/Linux, 25.2, yirmibes, ( , Tty)
+[2026-12-13 01:06:51] [MainWindow] [INFO] start done
+AŞAMA sunucu-yaniti-bekleniyor (sınır 50s) t=2[2026-12-13 01:06:51] [Package] [INFO] Logger setup completed.
+[2026-12-13 01:06:51] [Package] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+
+KALP t=5 aşama=sunucu-yaniti-bekleniyor bekleme=3/50
+[2026-12-13 01:06:56] [MainWindow] [INFO] package completed
+[2026-12-13 01:06:56] [Server] [INFO] Logger setup completed.
+[2026-12-13 01:06:56] [Server] [INFO] /home/pardus/sw-lab/m63/src/Main.py is starting.
+[2026-12-13 01:06:56] [MainWindow] [INFO] server url getted from new type config
+[2026-12-13 01:06:56] [MainWindow] [INFO] server url: http://127.0.0.1:9
+[2026-12-13 01:06:56] [MainWindow] [INFO] repo permission: 1
+[2026-12-13 01:06:56] [MainWindow] [INFO] myapps permission: 1
+[2026-12-13 01:06:56] [MainWindow] [INFO] Controlling server hashes
+[2026-12-13 01:06:56] [MainWindow] [INFO] server func done
+[2026-12-13 01:06:56] [Server] [WARNING] _open_hashes_stream Error: g-io-error-quark, 127.0.0.1 bağlantısı gerçekleştirilemedi:  Bağlantı reddedildi
+[2026-12-13 01:06:56] [Server] [ERROR] g-io-error-quark: 127.0.0.1 bağlantısı gerçekleştirilemedi:  Bağlantı reddedildi (39)
+Traceback (most recent call last):
+  File "/home/pardus/sw-lab/m63/src/Server.py", line 93, in _open_hashes_stream
+    success, data, etag = file.load_contents_finish(result)
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+gi.repository.GLib.GError: g-io-error-quark: 127.0.0.1 bağlantısı gerçekleştirilemedi:  Bağlantı reddedildi (39)
+[2026-12-13 01:06:56] [MainWindow] [INFO] ServerHashesCB : False
+[2026-12-13 01:06:56] [MainWindow] [INFO] in set_initial_home
+[2026-12-13 01:06:56] [MainWindow] [INFO] set_initial_home done.
+[2026-12-13 01:06:56] [MainWindow] [INFO] in set_applications
+[2026-12-13 01:06:56] [MainWindow] [INFO] set_applications done
+[2026-12-13 01:06:56] [MainWindow] [INFO] on_myapps_worker_done
+KALP t=10 aşama=sunucu-yaniti-bekleniyor bekleme=8/50
+KALP t=15 aşama=sunucu-yaniti-bekleniyor bekleme=13/50
+KALP t=20 aşama=sunucu-yaniti-bekleniyor bekleme=18/50
+AŞAMA tiklama-sonrasi (sınır 30s) t=21
+KALP t=25 aşama=tiklama-sonrasi bekleme=4/30
+KALP t=30 aşama=tiklama-sonrasi bekleme=9/30
+KALP t=35 aşama=tiklama-sonrasi bekleme=14/30
+{
+ "src": "/home/pardus/sw-lab/m63/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 20.1,
+   "mainstack": "home",
+   "homestack": "noserver",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": {
+    "mapped": true,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 0,
+   "installed_list_height": 1,
+   "installed_scroll": {
+    "upper": 209,
+    "page": 0
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar",
+   "seconds": 24.6,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": false,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 450
+   },
+   "callback_errors": []
+  },
+  {
+   "step": "kurulu-uygulamalar-15sn",
+   "seconds": 35.7,
+   "mainstack": "home",
+   "homestack": "pardushome",
+   "right_stack": "installed",
+   "connection": false,
+   "installed_button": {
+    "mapped": false,
+    "sensitive": true
+   },
+   "installed_rows": 90,
+   "installed_rows_mapped": 90,
+   "installed_list_height": 6750,
+   "installed_scroll": {
+    "upper": 6913,
+    "page": 450
+   },
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:9\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 6.7,
+ "chain": [
+  {
+   "ad": "ui_installedapps_scrolledwindow",
+   "tür": "ScrolledWindow",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "ui_installed_box",
+   "tür": "Box",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_installedapps_scrolledwindow:görünür"
+   ]
+  },
+  {
+   "ad": "ui_right_stack",
+   "tür": "Stack",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "___object_21___",
+   "tür": "Box",
+   "yükseklik": 450,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "ui_leftcats_box:gizli,vexpand",
+    "___object_25___:görünür",
+    "ui_right_stack:görünür"
+   ]
+  },
+  {
+   "ad": "ui_pardus_home_box",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": false,
+   "valign": "fill",
+   "çocuklar": [
+    "___object_21___:görünür"
+   ]
+  },
+  {
+   "ad": "homestack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": true,
+   "vexpand_set": true,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "homepaned",
+   "tür": "Paned",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "HomeBox",
+   "tür": "Box",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": [
+    "homepaned:görünür",
+    "bottomrevealer:görünür"
+   ]
+  },
+  {
+   "ad": "mainstack",
+   "tür": "Stack",
+   "yükseklik": 661,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  },
+  {
+   "ad": "MainWindow",
+   "tür": "Window",
+   "yükseklik": 760,
+   "vexpand": false,
+   "vexpand_set": false,
+   "hesaplanan": true,
+   "valign": "fill",
+   "çocuklar": []
+  }
+ ]
+}

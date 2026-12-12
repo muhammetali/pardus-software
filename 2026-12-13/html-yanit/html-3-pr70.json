@@ -1,0 +1,19 @@
+{
+ "src": "/home/pardus/sw-lab/m70/src",
+ "steps": [
+  {
+   "step": "bekleme-sonu",
+   "seconds": 60.0,
+   "mainstack": "home",
+   "homestack": "noserver",
+   "right_stack": "discover",
+   "connection": false,
+   "installed_button": null,
+   "installed_rows": 90,
+   "callback_errors": []
+  }
+ ],
+ "conf": "### pardus-software configuration file\n\n# Default official pardus-software server\nserver = http://127.0.0.1:8099\n\n# Enable repo section in software. Value 0 or 1.\nrepo = 1\n\n# Enable myapps section in software. Value 0 or 1.\nmyapps = 1",
+ "package": "1.0.7",
+ "left_splash_after": 7.0
+}
